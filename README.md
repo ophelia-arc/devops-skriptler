@@ -1,0 +1,3 @@
+
+## Skriptlər
+- vaxt.sh
